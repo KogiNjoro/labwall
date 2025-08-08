@@ -1,0 +1,23 @@
+.green{
+    color: lawngreen;
+}
+.orange{
+    color: orange;
+}
+.puple{
+    color: purple;
+}
+.red{
+    color: red;
+}
+.blue{
+    color: lightblue;
+}
+.black{
+    background-color: black;
+    height: 180px;
+    width: 370px;
+}
+.white{
+    color: aliceblue;
+}
